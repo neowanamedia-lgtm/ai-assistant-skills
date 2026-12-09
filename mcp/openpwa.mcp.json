@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openpwa": {
+      "type": "http",
+      "url": "https://www.openpwa.kr/mcp"
+    }
+  }
+}
